@@ -5,3 +5,5 @@ Avaa CP-> kirjoita käskyriville >ipconfig /all, paina enter. Kone listaa ison j
 Kun haluat tarkistaa kohteena olevan sivun  tietoja kirjoita komentoriville:
 
 ->nslookup, paina enter. Listaan tulee tietoja sivuston käyttämästä IP- ja porttinumeroista.
+
+Myös palvelinten määrän pystyy tarkistamaan CP:ssa komennolla netstat.
